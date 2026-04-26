@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Local Environment
+.env
+.env.local
+
+# Hardhat
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# Build outputs
+dist/
+client/dist/
+
+# System files
+.DS_Store
+Thumbs.db
